@@ -29,7 +29,7 @@ Para sustentar nossas estratégias de performance e presença digital, utilizamo
 ![Strategy](https://img.shields.io/badge/Focus-Market_Intelligence-orange)
 ![Performance](https://img.shields.io/badge/Focus-Performance-green)
 
-*(Sugestão: Adicione aqui as tecnologias que vocês usam nos projetos, ex: WordPress, React, GA4, Meta Ads, Python para dados, etc.)*
+Techs: WordPress, React, GA4, Meta Ads, Python para dados, NextJS, Laravel
 
 ---
 
